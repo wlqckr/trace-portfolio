@@ -363,3 +363,32 @@ a:hover { text-decoration-line: underline; text-underline-offset: 0.25em; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+.project-coming-soon {
+  display: grid;
+  min-height: 100vh;
+  min-height: 100svh;
+  place-content: center;
+  justify-items: center;
+  gap: 16px;
+  padding: 24px;
+  text-align: center;
+}
+
+.project-coming-soon p {
+  color: var(--muted);
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.project-coming-soon h1 {
+  font-size: 72px;
+  line-height: 1.15;
+}
+
+.project-coming-soon .primary { min-height: 44px; }
+
+@media (max-width: 600px) {
+  .project-coming-soon p { font-size: 15px; }
+  .project-coming-soon h1 { font-size: 44px; }
+}
