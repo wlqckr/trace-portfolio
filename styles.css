@@ -33,6 +33,8 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
 a:hover { text-decoration-line: underline; text-underline-offset: 0.25em; }
 [id] { scroll-margin-top: 20px; }
 
+.trace-wireframe-card .wireframe-preview img { border: 0; }
+
 .shell {
   width: min(100%, 1440px);
   margin-inline: auto;
