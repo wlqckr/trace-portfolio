@@ -189,12 +189,35 @@
         </div>
       </div>
     </section>
+
+    <section class="shell trace-wireframe" id="trace-wireframe" tabindex="-1" aria-labelledby="wireframe-title">
+      <a class="trace-wireframe-card" href="./wireframe.html" aria-labelledby="wireframe-title wireframe-cta">
+        <h2 id="wireframe-title" lang="en">
+          <span class="wireframe-desktop">PC web · Low-fidelity wireframe</span>
+          <span class="wireframe-mobile">Mobile web · Low-fidelity wireframe</span>
+        </h2>
+        <span class="primary" id="wireframe-cta">와이어프레임 열기</span>
+        <div class="wireframe-preview">
+          <img class="wireframe-desktop" src="./images/trace-wireframe/preview.png" width="1440" height="900" decoding="async" alt="">
+          <div class="trace-mobile-preview wireframe-mobile" aria-hidden="true">
+            <div class="trace-mobile-preview-header"><span>[LOGO]</span><span>[MENU]</span></div>
+            <div class="trace-mobile-preview-hero">
+              <p lang="en">Birthday Event</p>
+              <div class="trace-mobile-preview-title" lang="en">Birthday Event<br>Pendant merchandise</div>
+              <p lang="en">[Supporting Description]</p>
+              <div class="wireframe-bars"><span></span><span></span></div>
+              <div class="wireframe-placeholder"><span>[대표 UI 화면]<small>4:3</small></span></div>
+            </div>
+          </div>
+        </div>
+      </a>
+    </section>
   </main>
 
   <script>
     const portfolio = document.getElementById("portfolio");
     const trace = document.getElementById("trace");
-    const traceRoutes = new Set(["#trace", "#memory-guide"]);
+    const traceRoutes = new Set(["#trace", "#memory-guide", "#trace-wireframe"]);
     const homeTitle = document.title;
 
     function showCurrentView(isNavigation) {
