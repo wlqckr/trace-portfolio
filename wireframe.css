@@ -56,13 +56,24 @@
 .wireframe-hero-copy { grid-column: 1; grid-row: 2; }
 .wireframe-hero h1 { color: var(--gold); font: 700 clamp(28px, 2.78vw, 40px)/1.32 var(--sans); }
 .wireframe-hero-art {
+  position: relative;
   grid-area: 1 / 2 / -1;
   align-self: center;
-  display: flex;
+  box-sizing: content-box;
+  aspect-ratio: 675 / 438;
   margin-top: -106px;
+  overflow: hidden;
+  border-radius: 30% 0 0 0 / 46% 0 0 0;
   border-right: 18px solid var(--brown);
 }
-.wireframe-hero-art img { display: block; width: 100%; height: auto; }
+.wireframe-hero-art img {
+  /* Crop the white canvas around the photo in the Figma export. */
+  position: absolute;
+  inset: -4.11% auto auto -3.41%;
+  display: block;
+  width: 104.3%;
+  height: 106.62%;
+}
 .wireframe-reserve { display: grid; place-items: center; min-height: 52px; background: var(--gold); color: var(--white); }
 .wireframe-hero > .wireframe-reserve {
   grid-column: 1;
