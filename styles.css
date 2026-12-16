@@ -331,7 +331,6 @@ a:hover { text-decoration-line: underline; text-underline-offset: 0.25em; }
   .hero-copy p { max-width: 36ch; font-size: 15px; }
   .work { min-height: auto; gap: 20px; padding-block: 0 63px; }
   .section-intro p { font-size: 14px; }
-  .project-grid { grid-template-columns: minmax(0, 1fr); }
   .project-cover { min-height: clamp(215px, 76vw, 284px); }
   .about-inner { grid-template-columns: minmax(0, 1fr); gap: 18px; padding-block: 49px; }
   .about-title h2 { font-size: 34px; }
@@ -391,6 +390,7 @@ a:hover { text-decoration-line: underline; text-underline-offset: 0.25em; }
 .project-coming-soon .primary { min-height: 44px; }
 
 @media (max-width: 600px) {
+  .project-grid { grid-template-columns: minmax(0, 1fr); }
   .project-coming-soon p { font-size: 15px; }
   .project-coming-soon h1 { font-size: 44px; }
 }
