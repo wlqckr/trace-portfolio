@@ -7,6 +7,8 @@
   <title>Birthday 01 — Rabbit | TRACE</title>
   <link rel="stylesheet" href="./styles.css">
   <link rel="stylesheet" href="./wireframe.css?v=77b8109d1d">
+  <link rel="stylesheet" href="./candidate-save.css">
+  <script src="./candidate-save.js" defer></script>
 </head>
 <body class="wireframe-page">
   <link rel="stylesheet" href="./trace-product.css?v=design-details-1">
@@ -37,6 +39,11 @@
         <h1 id="birthday-title" lang="en">Birthday 01<br>Rabbit Pendant</h1>
         <p class="product-hero-message">좋아하는 마음을 일상 가까이에.</p>
         <p class="product-hero-description">아티스트의 생일을 기념하는 팬을 위해, 팬만 알아볼 토끼 실루엣을 실버 펜던트에 담았습니다.</p>
+        <div class="candidate-actions">
+          <button id="save-candidate" class="candidate-button" type="button" aria-pressed="false">후보 저장</button>
+          <a href="#saved-candidates">저장한 후보 보기</a>
+        </div>
+        <p id="candidate-status" class="candidate-status" role="status"></p>
       </div>
       <figure class="wireframe-hero-art">
         <img src="./images/trace-wireframe/hero.webp" width="704" height="467" alt="연한 파란색 전용 보관함과 실버 토끼 펜던트" fetchpriority="high">
@@ -90,6 +97,19 @@
       <h2 id="reservation-heading">예약 흐름을 미리 살펴보세요</h2>
       <p>10개 한정 제작을 가정한 포트폴리오 시안입니다.</p>
       <button class="wireframe-reserve" type="button" aria-haspopup="dialog" aria-controls="reservation-demo" data-open-reservation>예약 데모 열기</button>
+    </section>
+
+    <section class="wireframe-content candidate-section" id="saved-candidates" tabindex="-1" aria-labelledby="saved-candidates-title">
+      <h2 id="saved-candidates-title">저장한 후보</h2>
+      <p>이 브라우저에 저장한 후보를 다시 볼 수 있어요.</p>
+      <p id="candidate-empty">아직 저장한 후보가 없어요.</p>
+      <ul class="candidate-list">
+        <li id="saved-candidate" hidden>
+          <a href="#wireframe-hero">실버 토끼 펜던트 상세 보기</a>
+          <button id="remove-candidate" class="candidate-button" type="button">후보 삭제</button>
+        </li>
+      </ul>
+      <noscript><p>후보를 저장하려면 JavaScript를 켜 주세요.</p></noscript>
     </section>
   </main>
 

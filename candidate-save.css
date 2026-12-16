@@ -1,0 +1,68 @@
+.candidate-actions,
+#saved-candidate:not([hidden]) {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+
+.candidate-button,
+.candidate-actions a,
+#saved-candidate a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.candidate-button {
+  padding: 8px 16px;
+  border: 1px solid currentColor;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--ink, #171717);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.candidate-button:hover,
+.candidate-button[aria-pressed="true"] {
+  background: var(--accent, #facc15);
+}
+
+.candidate-button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.candidate-status,
+.candidate-section p {
+  color: var(--product-copy, #4d4740);
+  line-height: 1.5;
+}
+
+.candidate-status:empty { position: absolute; }
+
+.candidate-list:has(> [hidden]) {
+  display: none;
+}
+
+.candidate-section {
+  display: grid;
+  gap: 16px;
+  padding-block: 48px;
+  scroll-margin-top: 112px;
+}
+
+.candidate-list {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+#saved-candidate {
+  justify-content: space-between;
+  padding: 8px 16px;
+  border: 1px solid var(--product-line, #d6cfc4);
+  border-radius: 8px;
+}
