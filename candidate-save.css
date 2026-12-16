@@ -17,7 +17,7 @@
 .candidate-button {
   padding: 8px 16px;
   border: 1px solid currentColor;
-  border-radius: 8px;
+  border-radius: var(--button-radius);
   background: transparent;
   color: var(--ink, #171717);
   font: inherit;
@@ -64,5 +64,5 @@
   justify-content: space-between;
   padding: 8px 16px;
   border: 1px solid var(--product-line, #d6cfc4);
-  border-radius: 8px;
+  border-radius: var(--card-radius);
 }

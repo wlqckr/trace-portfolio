@@ -2,8 +2,8 @@
 .wireframe-page .product-hero-message { color: var(--product-ink); font-size: 22px; font-weight: 700; }
 .product-hero-description, .wireframe-card-copy p, .product-package-copy p { color: var(--product-copy); line-height: 1.65; }
 .wireframe-page .wireframe-hero > .wireframe-reserve { margin-top: 30px; font-size: 17px; }
-.wireframe-page .wireframe-reserve { padding: 10px 24px; border: 1px solid var(--product-ink); border-radius: 60px; background: transparent; color: var(--product-ink); font-weight: 700; cursor: pointer; font-family: inherit; text-decoration: none; }
-.wireframe-page .wireframe-reserve:hover { background: var(--product-ink); color: var(--white); }
+.wireframe-page .wireframe-reserve { padding: 10px 24px; border: 1px solid transparent; border-radius: var(--button-radius); background: var(--accent); color: var(--ink); min-height: 48px; font-weight: 700; cursor: pointer; font-family: inherit; text-decoration: none; }
+.wireframe-page .wireframe-reserve:hover { background: var(--accent-hover); color: var(--ink); }
 .product-text-button, .product-nav-links a { font: inherit; color: inherit; }
 .product-text-button { justify-self: start; padding: 0; background: transparent; border: 0; cursor: pointer; text-align: left; text-decoration: underline; }
 .product-nav-links { display: flex; justify-content: flex-end; gap: clamp(10px, 1.65vw, 24px); font-size: 15px; font-weight: 700; }
@@ -22,7 +22,7 @@
 .product-package-copy h2, .product-reservation h2 { font-size: clamp(26px, 2.7vw, 38px); line-height: 1.3; }
 .product-reservation { gap: 16px; justify-items: center; text-align: center; }
 .wireframe-page :is(#wireframe-benefits,#product-package,#reservation-guide) { scroll-margin-top: 106px; }
-.product-demo { width: min(500px,calc(100% - 32px)); max-height: calc(100% - 32px); border: 0; border-radius: 16px; padding: clamp(20px,4vw,32px); color: var(--brown); }
+.product-demo { width: min(500px,calc(100% - 32px)); max-height: calc(100% - 32px); border: 0; border-radius: 10px; padding: clamp(20px,4vw,32px); color: var(--brown); }
 .product-demo[open] { display: grid; gap: 16px; }
 .product-demo::backdrop { background: #22140899; }
 .product-demo h2 { font-size: clamp(22px, 4vw, 26px); }
@@ -75,7 +75,7 @@
 .wireframe-page .wireframe-card-copy h3,
 .product-package-copy h2,
 .product-reservation h2 { color: var(--product-ink); }
-.product-package-art { margin: 0; overflow: hidden; border-radius: 12px; }
+.product-package-art { margin: 0; overflow: hidden; border-radius: var(--card-radius); }
 .product-package-art img { display: block; width: 100%; height: auto; aspect-ratio: 8 / 5; object-fit: cover; }
 .product-package-copy > p { max-width: 48ch; }
 .product-package-copy .product-edition { color: var(--product-ink); font-size: 15px; }
