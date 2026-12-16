@@ -89,8 +89,8 @@ a:hover { text-decoration-line: underline; text-underline-offset: 0.25em; }
   min-height: calc(100vh - 89px);
   min-height: calc(100svh - 89px);
   flex-direction: column;
-  justify-content: center;
-  padding-block: 28px 110px;
+  justify-content: flex-start;
+  padding-block: clamp(64px, 6.1vw, 88px) 88px;
 }
 .eyebrow {
   color: var(--muted);
@@ -98,27 +98,40 @@ a:hover { text-decoration-line: underline; text-underline-offset: 0.25em; }
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
+.hero > .eyebrow {
+  color: #3c5649;
+  font-size: 14px;
+  letter-spacing: 0.08em;
+}
 .hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(250px, 290px);
-  align-items: end;
-  gap: 40px;
-  margin-top: 24px;
+  grid-template-columns: minmax(0, 1fr) minmax(250px, 308px);
+  row-gap: clamp(28px, 3vw, 44px);
+  margin-top: 16px;
 }
 .hero-title {
-  --hero-line-size: clamp(60px, 8vw, 112px);
-  font: 800 var(--hero-line-size)/0.98 var(--sans);
-  letter-spacing: -0.055em;
+  --hero-line-size: clamp(68px, 10.2vw, 146px);
+  grid-column: 1 / -1;
+  color: #26322c;
+  font: 500 var(--hero-line-size)/0.98 var(--sans);
+  letter-spacing: -0.045em;
 }
-.hero-title > span {
-  display: block;
-  width: max-content;
-  white-space: nowrap;
+.hero-title > span { display: block; }
+.hero-title > span + span {
+  margin-inline-start: clamp(48px, 9.5vw, 136px);
+  color: #3c5649;
+  font-size: calc(var(--hero-line-size) * 1.11);
+  font-weight: 450;
 }
-.hero-title > span + span { font-size: calc(var(--hero-line-size) * 1.2); }
-.hero-copy { display: grid; justify-items: start; gap: 24px; }
-.hero-copy p, .section-intro p, .project-copy p, .about-copy p { color: var(--muted); line-height: 1.65; }
-.hero-copy p { font-size: 17px; word-break: keep-all; }
+.hero-copy {
+  display: grid;
+  grid-column: 2;
+  justify-items: start;
+  gap: 16px;
+}
+.section-intro p, .project-copy p, .about-copy p { color: var(--muted); line-height: 1.65; }
+.hero-copy p { color: #4e5a52; font-size: 17px; line-height: 1.65; word-break: keep-all; }
+.hero-copy .primary { font-weight: 600; }
 .primary, .secondary {
   display: inline-flex;
   min-height: 48px;
@@ -309,10 +322,6 @@ a:hover { text-decoration-line: underline; text-underline-offset: 0.25em; }
 .appendix-grid .trace-body { font-size: 14px; }
 [tabindex="-1"]:focus { outline: none; }
 
-@media (max-width: 1000px) {
-  .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(200px, 270px); gap: 24px; }
-}
-
 @media (max-width: 920px) {
   :root {
     --gutter: clamp(16px, 6.4vw, 24px);
@@ -328,11 +337,13 @@ a:hover { text-decoration-line: underline; text-underline-offset: 0.25em; }
   .hero {
     min-height: calc(100vh - 57px);
     min-height: calc(100svh - 57px);
+    justify-content: center;
     padding-block: 48px 56px;
   }
-  .hero-grid { grid-template-columns: minmax(0, 1fr); align-items: start; gap: 24px; margin-top: 16px; }
-  .hero-title { --hero-line-size: clamp(38px, 13.6vw, 90px); }
-  .hero-copy { gap: 16px; }
+  .hero-grid { grid-template-columns: minmax(0, 1fr); row-gap: 28px; }
+  .hero-title { --hero-line-size: clamp(36px, 12.8vw, 94px); }
+  .hero-title > span + span { margin-inline-start: clamp(24px, 8.5vw, 72px); }
+  .hero-copy { grid-column: 1; }
   .hero-copy p { max-width: 36ch; font-size: 15px; }
   .work { gap: 24px; padding-block: 0 64px; }
   .project-copy { padding: 16px; }
