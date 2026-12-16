@@ -10,9 +10,10 @@
 .product-nav-links a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
 .product-nav-links a:hover { text-decoration: underline; }
 .wireframe-page .wireframe-benefits { min-height: auto; }
-.wireframe-page .wireframe-benefit { min-height: 0; overflow: hidden; border-color: var(--product-line); border-radius: 12px; background: var(--white); }
-.wireframe-page .wireframe-card-copy h3 { font-weight: 700; }
-.wireframe-page .wireframe-section-heading h2 { width: auto; min-height: 0; background: none; color: var(--product-ink); font-size: clamp(28px, 3vw, 42px); }
+.wireframe-page .wireframe-benefit { min-height: 0; overflow: hidden; border-color: var(--product-line); background: var(--white); }
+.wireframe-page .wireframe-card-copy h3 { font-size: 18px; font-weight: 700; line-height: 26px; }
+.wireframe-page .wireframe-card-copy p { line-height: 25px; }
+.wireframe-page .wireframe-section-heading h2 { width: auto; min-height: 0; background: none; color: var(--product-ink); font-size: clamp(28px, 2.5vw, 36px); line-height: 1.22; }
 .product-eyebrow { color: var(--gold); font: 700 13px/1.4 var(--sans); letter-spacing: .12em; }
 .product-package, .product-reservation { display: grid; gap: clamp(24px, 4.2vw, 60px); padding-block: clamp(56px, 7.64vw, 110px); }
 .product-package { grid-template-columns: repeat(2,minmax(0,1fr)); align-items: center; }
@@ -68,7 +69,9 @@
 .wireframe-page .wireframe-hero h1 { color: var(--product-ink); }
 .wireframe-page .wireframe-hero-art { border: 0; }
 .wireframe-page .wireframe-section-heading > p:last-child { color: var(--product-copy); text-align: center; }
-.wireframe-page .wireframe-card-copy { gap: 8px; padding: 20px 22px 24px; }
+.wireframe-page .wireframe-card-art { aspect-ratio: 384 / 257; border: 0; }
+.wireframe-page .wireframe-card-art img { position: static; object-fit: contain; }
+.wireframe-page .wireframe-card-copy { gap: 8px; padding: 20px; }
 .wireframe-page .wireframe-card-copy h3,
 .product-package-copy h2,
 .product-reservation h2 { color: var(--product-ink); }
@@ -79,8 +82,12 @@
 .wireframe-page .wireframe-footer-logo { background: transparent; padding: 0; font-size: 17px; font-weight: 700; }
 
 @media (min-width: 768px) {
-  .wireframe-page .wireframe-benefits { padding-block: 96px; }
+  .wireframe-page .wireframe-benefits { padding-block: 100px; }
   .wireframe-page .wireframe-benefit-grid { align-items: stretch; }
+}
+
+@media (min-width: 1440px) {
+  .wireframe-page .wireframe-benefit { min-height: 380px; }
 }
 
 @media (max-width: 767px) {
