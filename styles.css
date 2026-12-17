@@ -6,6 +6,22 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("./fonts/instrument-serif-regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("./fonts/instrument-serif-italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+
 :root {
   color-scheme: light;
   --paper: #faf9f6;
@@ -110,18 +126,17 @@ a:hover { text-decoration-line: underline; text-underline-offset: 0.25em; }
   margin-top: 16px;
 }
 .hero-title {
-  --hero-line-size: clamp(68px, 10.2vw, 146px);
+  --hero-line-size: clamp(132px, 15.625vw, 225px);
   grid-column: 1 / -1;
-  color: #26322c;
-  font: 500 var(--hero-line-size)/0.98 var(--sans);
-  letter-spacing: -0.045em;
+  color: #202a24;
+  font: 400 var(--hero-line-size)/0.86 "Instrument Serif", Georgia, serif;
 }
 .hero-title > span { display: block; }
 .hero-title > span + span {
   margin-inline-start: clamp(48px, 9.5vw, 136px);
   color: #3c5649;
-  font-size: calc(var(--hero-line-size) * 1.11);
-  font-weight: 450;
+  font-size: calc(var(--hero-line-size) * 0.925);
+  font-style: italic;
 }
 .hero-copy {
   display: grid;
@@ -341,7 +356,7 @@ a:hover { text-decoration-line: underline; text-underline-offset: 0.25em; }
     padding-block: 48px 56px;
   }
   .hero-grid { grid-template-columns: minmax(0, 1fr); row-gap: 28px; }
-  .hero-title { --hero-line-size: clamp(36px, 12.8vw, 94px); }
+  .hero-title { --hero-line-size: clamp(48px, 16.8vw, 140px); }
   .hero-title > span + span { margin-inline-start: clamp(24px, 8.5vw, 72px); }
   .hero-copy { grid-column: 1; }
   .hero-copy p { max-width: 36ch; font-size: 15px; }
