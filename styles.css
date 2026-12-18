@@ -296,11 +296,19 @@ a:hover { text-decoration-line: underline; text-underline-offset: 0.25em; }
   line-height: 1.55;
   word-break: keep-all;
 }
+.trace-hero-art {
+  position: relative;
+  aspect-ratio: 675 / 438;
+  overflow: hidden;
+  border-radius: 30% var(--card-radius) var(--card-radius) var(--card-radius) / 46% var(--card-radius) var(--card-radius) var(--card-radius);
+}
 .trace-hero-image {
+  /* Match the wireframe crop to remove the white border in the original export. */
+  position: absolute;
+  inset: -4.11% auto auto -3.41%;
   display: block;
-  width: 100%;
-  height: auto;
-  border-radius: var(--card-radius);
+  width: 104.3%;
+  height: 106.62%;
 }
 
 .trace-results { display: grid; gap: 24px; padding-block: 56px 72px; }
@@ -387,7 +395,6 @@ a:hover { text-decoration-line: underline; text-underline-offset: 0.25em; }
   .trace-bar .trace-back { padding-inline: 10px; font-size: 14px; }
   .trace-intro, .memory-grid { grid-template-columns: minmax(0, 1fr); }
   .trace-intro { padding-block: 24px 32px; }
-  .trace-hero-image { aspect-ratio: 16 / 9; object-fit: cover; }
   .trace-results { gap: 16px; }
   .trace-concept { margin-block-start: 16px; }
   .memory-card { display: grid; grid-template-columns: minmax(84px, 29%) minmax(0, 1fr); }
