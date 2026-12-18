@@ -297,18 +297,21 @@ a:hover { text-decoration-line: underline; text-underline-offset: 0.25em; }
   word-break: keep-all;
 }
 .trace-hero-art {
-  position: relative;
   aspect-ratio: 675 / 438;
+}
+.trace-photo {
+  position: relative;
   overflow: hidden;
   border-radius: 30% var(--card-radius) var(--card-radius) var(--card-radius) / 46% var(--card-radius) var(--card-radius) var(--card-radius);
 }
-.trace-hero-image {
+.trace-photo > img {
   /* Match the wireframe crop to remove the white border in the original export. */
   position: absolute;
   inset: -4.11% auto auto -3.41%;
   display: block;
   width: 104.3%;
   height: 106.62%;
+  object-fit: fill;
 }
 
 .trace-results { display: grid; gap: 24px; padding-block: 56px 72px; }
