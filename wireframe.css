@@ -67,10 +67,12 @@
   border-right: 18px solid var(--brown);
 }
 .wireframe-hero-art img {
+  /* Crop the white canvas around the photo in the Figma export. */
+  position: absolute;
+  inset: -4.11% auto auto -3.41%;
   display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+  width: 104.3%;
+  height: 106.62%;
 }
 .wireframe-reserve { display: grid; place-items: center; min-height: 52px; background: var(--gold); color: var(--white); }
 .wireframe-hero > .wireframe-reserve {
