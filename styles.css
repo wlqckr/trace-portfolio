@@ -313,7 +313,13 @@ a:hover { text-decoration-line: underline; text-underline-offset: 0.25em; }
   height: 106.62%;
   object-fit: fill;
 }
-.project-cover.trace-photo > img { object-fit: cover; }
+/* Frame the product without the source image's rounded white corner. */
+.project-cover.trace-photo { border-radius: 0; }
+.project-cover.trace-photo > img {
+  inset: -19.2% auto auto -14.3333%;
+  width: 117.3333%;
+  height: auto;
+}
 
 .trace-results { display: grid; gap: 24px; padding-block: 56px 72px; }
 .trace-section-title { font-size: clamp(25px, 3vw, 40px); line-height: 1.2; letter-spacing: -0.035em; }
